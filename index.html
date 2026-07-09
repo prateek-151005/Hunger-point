@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hunger Point</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h2>🍔 Hunger Point</h2>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cart-count">0</span>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Fresh Food Delivered To Your Door</h1>
+
+        <p>Delicious burgers, pizzas, momos, fries and much more.</p>
+
+        <button id="order-btn">Order Now</button>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <h2>Popular Dishes</h2>
+
+      <div class="food-container">
+        <div class="food-card">
+          <img
+            src="https://blog.swiggy.com/wp-content/uploads/2025/01/Image-9_-meat-burger-1024x538.png"
+            alt="Burger"
+          />
+
+          <h3>Burger</h3>
+
+          <p>₹199</p>
+
+          <button class="add-cart" data-name="Burger" data-price="199">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="food-card">
+          <img
+            src="https://cdn.pixabay.com/photo/2020/05/17/04/22/pizza-5179939_640.jpg"
+            alt="Pizza"
+          />
+
+          <h3>Pizza</h3>
+
+          <p>₹299</p>
+
+          <button class="add-cart" data-name="Pizza" data-price="299">
+            Add to Cart
+          </button>
+        </div>
+
+        <div class="food-card">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/038/972/466/small/ai-generated-veg-steam-momo-nepalese-traditional-dish-momo-stuffed-with-vegetables-and-then-cooked-and-served-with-sauce-over-a-rustic-wooden-background-selective-focus-photo.jpg"
+            alt="Momos"
+          />
+
+          <h3>Momos</h3>
+
+          <p>₹149</p>
+
+          <button class="add-cart" data-name="Momos" data-price="149">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Us</h2>
+
+      <p>
+        Hunger Point serves delicious meals made with fresh ingredients. We
+        deliver hot and tasty food quickly to your doorstep.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+
+      <p>Email : hungerpoint@gmail.com</p>
+
+      <p>Phone : +91 9876543210</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Hunger Point. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
